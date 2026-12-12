@@ -1,0 +1,12 @@
+{
+  "SubmitFlashEnabled": true,
+  "SubmitFlashColor": "#2F6FFF",
+  "SubmitFlashFrames": 1,
+  "SubmitFlashOpacity": 0.24,
+  "GenerationFlash": true,
+  "ReadyFlashColor": "#FF2A39",
+  "ReadyFlashFrames": 4,
+  "ReadyFlashOpacity": 0.24,
+  "ReadyFlashAlternates": true,
+  "DoubleCtrlWindowMs": 350
+}
